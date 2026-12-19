@@ -22,6 +22,7 @@ All of it is free and public. Once you've downloaded an app it's yours, and I ca
 | [Cipher](#tools-for-solutions-hub) | Scrambles a message so only someone with the password can read it | Windows, Linux, in Solutions Hub | 1.0 |
 | [Checksum](#tools-for-solutions-hub) | Checks a download is the real file | Windows, Linux, in Solutions Hub | 1.0 |
 | [Authenticator](#tools-for-solutions-hub) | Two-factor sign-in codes kept on your computer | Windows, Linux, in Solutions Hub | 1.0 |
+| [Passwords](#tools-for-solutions-hub) | Strong passwords and passphrases, and a strength checker | Windows, Linux, in Solutions Hub | 1.0 |
 
 #### Solutions Hub
 
@@ -63,12 +64,13 @@ It handles JPEG, PNG, WebP and HEIC photos, MP4, MOV and WebM video, PDFs, and W
 
 #### Tools for Solutions Hub
 
-Four small apps that run inside Solutions Hub. Each one works offline, never sends anything anywhere, and has all of its code public under the MIT licence. To add one, go to Home in the hub, choose Community app, then Add from GitHub, and paste its link.
+Small apps that run inside Solutions Hub. Each one works offline, never sends anything anywhere, and has all of its code public under the MIT licence. To add one, go to Home in the hub, choose Community app, then Add from GitHub, and paste its link.
 
 - [Lockbox](https://github.com/Project-Solutions-2026/Lockbox) locks any file with a password before you store it or send it. Without the password, the locked file is just noise.
 - [Cipher](https://github.com/Project-Solutions-2026/Cipher) scrambles a message with a password, so you can paste it into any chat, email or note and only the person with the password can read it.
 - [Checksum](https://github.com/Project-Solutions-2026/Checksum) checks that a download is exactly the file that was published, and tells you in plain words whether it matches.
 - [Authenticator](https://github.com/Project-Solutions-2026/Authenticator) keeps your two-factor sign-in codes on your computer, with no account or cloud sync. Backups are encrypted with a password you choose, and accounts can be moved across from Google Authenticator.
+- [Passwords](https://github.com/Project-Solutions-2026/Passwords) makes strong random passwords and easy-to-remember passphrases, and shows roughly how long any password would take to guess. Nothing you make or check is saved.
 
 Lockbox, Cipher and Authenticator backups all use AES-256-GCM encryption, with the key made from your password. Authenticator's codes are saved inside the hub, encrypted with your hub password.
 
