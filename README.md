@@ -18,6 +18,10 @@ All of it is free and public. Once you've downloaded an app it's yours, and I ca
 | [Vault](#vault) | A crypto wallet where the keys stay on your computer | Windows, Linux | 1.0 beta |
 | [Snicker](#snicker) | Private chat on servers you own | Android, and desktop through Solutions Hub | 0.15 beta |
 | [Scrubber](#scrubber) | Removes metadata from photos, videos and documents | Android, and desktop through Solutions Hub | 0.10 beta |
+| [Lockbox](#tools-for-solutions-hub) | Locks any file with a password | Windows, Linux, in Solutions Hub | 1.0 |
+| [Cipher](#tools-for-solutions-hub) | Scrambles a message so only someone with the password can read it | Windows, Linux, in Solutions Hub | 1.0 |
+| [Checksum](#tools-for-solutions-hub) | Checks a download is the real file | Windows, Linux, in Solutions Hub | 1.0 |
+| [Authenticator](#tools-for-solutions-hub) | Two-factor sign-in codes kept on your computer | Windows, Linux, in Solutions Hub | 1.0 |
 
 #### Solutions Hub
 
@@ -25,7 +29,7 @@ A desktop app for Windows and Linux that holds the apps in one window. You add o
 
 It comes with Snicker and Scrubber.
 
-Anyone can also make an app for the hub and share it from GitHub. Each one runs in a sandbox that keeps it away from your chats and files. See the [guide to making apps](https://github.com/Project-Solutions-2026/Solutions-Hub/blob/main/MAKING-APPS.md), or try [Notepad](https://github.com/Project-Solutions-2026/Notepad-Demo).
+Anyone can also make an app for the hub and share it from GitHub. Each one runs in a sandbox that keeps it away from your chats and files. See the [guide to making apps](https://github.com/Project-Solutions-2026/Solutions-Hub/blob/main/MAKING-APPS.md), or try [Notepad](https://github.com/Project-Solutions-2026/Notepad-Demo). Our own tools for the hub are listed [below](#tools-for-solutions-hub).
 
 [Download](https://github.com/Project-Solutions-2026/Solutions-Hub/releases/latest) · [Repository](https://github.com/Project-Solutions-2026/Solutions-Hub) · [Discussions](https://github.com/Project-Solutions-2026/Solutions-Hub/discussions)
 
@@ -56,6 +60,17 @@ It has no internet permission at all, so it couldn't upload your files even if i
 It handles JPEG, PNG, WebP and HEIC photos, MP4, MOV and WebM video, PDFs, and Word, Excel, PowerPoint and OpenDocument files. There's also a blur tool for faces, number plates and text, and a check-only mode if you just want to see what a file gives away. On a computer, it's part of Solutions Hub.
 
 [Download](https://github.com/Project-Solutions-2026/Scrubber-App/releases/latest) · [Repository and metadata guide](https://github.com/Project-Solutions-2026/Scrubber-App) · [Discussions](https://github.com/Project-Solutions-2026/Scrubber-App/discussions)
+
+#### Tools for Solutions Hub
+
+Four small apps that run inside Solutions Hub. Each one works offline, never sends anything anywhere, and has all of its code public under the MIT licence. To add one, go to Home in the hub, choose Community app, then Add from GitHub, and paste its link.
+
+- [Lockbox](https://github.com/Project-Solutions-2026/Lockbox) locks any file with a password before you store it or send it. Without the password, the locked file is just noise.
+- [Cipher](https://github.com/Project-Solutions-2026/Cipher) scrambles a message with a password, so you can paste it into any chat, email or note and only the person with the password can read it.
+- [Checksum](https://github.com/Project-Solutions-2026/Checksum) checks that a download is exactly the file that was published, and tells you in plain words whether it matches.
+- [Authenticator](https://github.com/Project-Solutions-2026/Authenticator) keeps your two-factor sign-in codes on your computer, with no account or cloud sync. Backups are encrypted with a password you choose, and accounts can be moved across from Google Authenticator.
+
+Lockbox, Cipher and Authenticator backups all use AES-256-GCM encryption, with the key made from your password. Authenticator's codes are saved inside the hub, encrypted with your hub password.
 
 ### A separate project
 
