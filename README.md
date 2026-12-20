@@ -24,6 +24,7 @@ All of it is free and public. Once you've downloaded an app it's yours, and I ca
 | [Authenticator](#tools-for-solutions-hub) | Two-factor sign-in codes kept on your computer | Windows, Linux, in Solutions Hub | 1.0 |
 | [Passwords](#tools-for-solutions-hub) | Strong passwords and passphrases, and a strength checker | Windows, Linux, in Solutions Hub | 1.0 |
 | [QR](#tools-for-solutions-hub) | Makes QR codes, and reads the one in any picture | Windows, Linux, in Solutions Hub | 1.0 |
+| [Splitter](#tools-for-solutions-hub) | Splits a recovery phrase or secret into parts | Windows, Linux, in Solutions Hub | 1.0 |
 
 #### Solutions Hub
 
@@ -73,6 +74,7 @@ Small apps that run inside Solutions Hub. Each one works offline, never sends an
 - [Authenticator](https://github.com/Project-Solutions-2026/Authenticator) keeps your two-factor sign-in codes on your computer, with no account or cloud sync. Backups are encrypted with a password you choose, and accounts can be moved across from Google Authenticator.
 - [Passwords](https://github.com/Project-Solutions-2026/Passwords) makes strong random passwords and easy-to-remember passphrases, and shows roughly how long any password would take to guess. Nothing you make or check is saved.
 - [QR](https://github.com/Project-Solutions-2026/QR) makes QR codes for links, Wi-Fi and contacts, and reads the QR code in any picture you choose, showing links in full before you open them.
+- [Splitter](https://github.com/Project-Solutions-2026/Splitter) splits a recovery phrase or any secret into parts, so any few of them rebuild it and fewer show nothing. Keep the parts in different places, and losing one is no longer a disaster.
 
 Lockbox, Cipher and Authenticator backups all use AES-256-GCM encryption, with the key made from your password. Authenticator's codes are saved inside the hub, encrypted with your hub password.
 
