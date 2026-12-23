@@ -1,6 +1,6 @@
 ## Project Solutions
 
-https://github.com/user-attachments/assets/f13c8f92-5a7f-489b-83b1-1cbd73506e76
+https://github.com/user-attachments/assets/80b633d8-9043-451a-a84d-d1262d6af5e1
 
 I'm an anonymous developer building a small library of privacy-first apps. There's no company behind this and no name attached to it, just software that keeps your data on your side.
 
